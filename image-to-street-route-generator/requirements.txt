@@ -1,0 +1,9 @@
+numpy>=1.26,<3
+Pillow>=10,<13
+opencv-python>=4.8,<5
+matplotlib>=3.8,<4
+networkx>=3.2,<4
+osmnx>=2.0,<3
+shapely>=2.0,<3
+pyproj>=3.6,<4
+scipy>=1.11,<2
